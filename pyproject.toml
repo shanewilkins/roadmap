@@ -53,6 +53,7 @@ dependencies = [
     "click>=8.4.0,<9.0.0",
     "rich>=15.0.0,<16.0.0",
     "pyyaml>=6.0.3,<7.0.0",
+    "pytest>=9.2.0",
 ]
 
 [project.optional-dependencies]
@@ -151,6 +152,15 @@ markers = [
     "performance: Performance-focused tests",
     "mock_scanning: Tests with mocked repository scanning operations",
     "no_xdist: Tests that should not run in parallel (disables xdist parallelization)"
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-xdist>=3.8.0",
+    "ruff>=0.17.6",
+    "tach>=0.35.3",
+    "ty>=0.0.108",
 ]
 
 # Coverage configuration moved to config/.coveragerc
